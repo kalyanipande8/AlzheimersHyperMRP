@@ -1,0 +1,12 @@
+numpy
+scipy
+pandas
+scikit-learn
+nibabel
+matplotlib
+torch
+torchvision
+geomstats
+networkx
+scikit-image
+tqdm

@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# virtual env
+.venv/
+env/
+venv/
+
+# Jupyter
+.ipynb_checkpoints
+
+# Data
+data/
+
+# OS
+.DS_Store
+
+# models/artifacts
+models/
+
+# secrets
+*.pem
+*.key
+kaggle.json
